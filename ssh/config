@@ -1,0 +1,15 @@
+# macOS keychain
+Host *
+  UseKeychain yes
+  AddKeysToAgent yes
+
+# GitHub repos
+Host github.com
+  User git
+  IdentityFile ~/.ssh/github
+  IdentitiesOnly yes
+
+# local network devices
+Host *.local
+  IdentityFile ~/.ssh/local
+  IdentitiesOnly yes
