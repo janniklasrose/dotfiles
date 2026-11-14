@@ -1,0 +1,4 @@
+# See `man gitattributes`
+
+# Auto-normalise all line endings to LF
+#* text=auto

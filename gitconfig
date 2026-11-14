@@ -1,0 +1,20 @@
+[user]
+	name = Jan N Rose
+	email = janniklas.rose@gmail.com
+[init]
+	defaultBranch = main
+[rebase]
+	autoSquash = true
+	updateRefs = true
+[rerere]
+	enabled = true
+[push]
+	autoSetupRemote = true
+[alias]
+	adog = log --all --decorate --oneline --graph
+	last = log -n1 --stat --summary
+[filter "lfs"]
+	smudge = git-lfs smudge -- %f
+	process = git-lfs filter-process
+	required = true
+	clean = git-lfs clean -- %f

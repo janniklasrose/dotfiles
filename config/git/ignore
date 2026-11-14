@@ -1,0 +1,10 @@
+# See `man gitignore`
+
+# macOS
+.DS_Store
+# Python
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+# Git
+.worktrees/
