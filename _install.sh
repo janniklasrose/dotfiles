@@ -93,3 +93,13 @@ _link oh-my-zsh/custom/ ~/.oh-my-zsh/custom
 _link ssh/config        ~/.ssh/config
 _link zprofile          ~/.zprofile
 _link zshrc             ~/.zshrc
+
+# Install all homebrew formulae and casks
+if ! command -v brew >/dev/null 2>&1; then
+  printf 'Homebrew is required to install packages.\n' >&2
+  exit 1
+fi
+# Skip upgrades of installed packages and checks of their dependents
+export HOMEBREW_NO_INSTALL_UPGRADE=1
+export HOMEBREW_NO_INSTALLED_DEPENDENTS_CHECK=1
+cat "${DOTFILES}"/_homebrew/* | grep -v '^[[:space:]]*#' | xargs brew install
