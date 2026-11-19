@@ -107,3 +107,11 @@ source $ZSH/oh-my-zsh.sh
 # Example aliases
 # alias zshconfig="mate ~/.zshrc"
 # alias ohmyzsh="mate ~/.oh-my-zsh"
+
+# Random cowsay, once per calendar day across terminal sessions.
+cowsay_stamp="/tmp/daily-cowsay/${UID}-$(date +%F)"
+if [[ ! -e "${cowsay_stamp}" ]]; then
+  fortune | cowsay -f "$(ls -1 /opt/homebrew/share/cowsay/cows/ | sort -R | head -1)"
+  mkdir -p /tmp/daily-cowsay
+  touch "${cowsay_stamp}"
+fi
