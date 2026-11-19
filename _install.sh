@@ -77,7 +77,7 @@ _link () {
       printf 'Backup already exists: %s\n' "${backup}" >&2
       return 1
     fi
-    mv "${target}" "${backup}" || return 1
+    mv -n "${target}" "${backup}" || return 1
     printf 'Backed up %s to %s\n' "${target}" "${backup}" >&2
   fi
 
