@@ -9,6 +9,12 @@ Host github.com
   IdentityFile ~/.ssh/github
   IdentitiesOnly yes
 
+# GitLab repos
+Host gitlab.com
+  User git
+  IdentityFile ~/.ssh/gitlab
+  IdentitiesOnly yes
+
 # local network devices
 Host *.local
   IdentityFile ~/.ssh/local
