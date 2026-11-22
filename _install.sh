@@ -89,7 +89,6 @@ _link condarc           ~/.condarc
 _link config/gh/        ~/.config/gh
 _link config/git/       ~/.config/git
 _link gitconfig         ~/.gitconfig
-_link oh-my-zsh/custom/ ~/.oh-my-zsh/custom
 _link ssh/config        ~/.ssh/config
 _link zprofile          ~/.zprofile
 _link zshrc             ~/.zshrc
