@@ -5,3 +5,5 @@ fortune
 smartmontools
 wakeonlan
 wget
+# Casks
+monitorcontrol
