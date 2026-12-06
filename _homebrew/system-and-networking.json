@@ -1,0 +1,13 @@
+{
+  "formulae": [
+    "cowsay",
+    "curl",
+    "fortune",
+    "smartmontools",
+    "wakeonlan",
+    "wget"
+  ],
+  "casks": [
+    "monitorcontrol"
+  ]
+}

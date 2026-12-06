@@ -1,0 +1,15 @@
+{
+  "formulae": [
+    "gh",
+    "git",
+    "git-lfs",
+    "uv"
+  ],
+  "casks": [
+    "arduino-ide",
+    "chatgpt",
+    "codex",
+    "ghostty",
+    "raspberry-pi-imager"
+  ]
+}

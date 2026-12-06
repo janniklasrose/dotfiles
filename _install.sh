@@ -101,4 +101,9 @@ fi
 # Skip upgrades of installed packages and checks of their dependents
 export HOMEBREW_NO_INSTALL_UPGRADE=1
 export HOMEBREW_NO_INSTALLED_DEPENDENTS_CHECK=1
-cat "${DOTFILES}"/_homebrew/* | grep -v '^[[:space:]]*#' | xargs brew install
+if ! command -v jq >/dev/null 2>&1; then
+  printf 'jq is required to read Homebrew package lists.\n' >&2
+  exit 1
+fi
+jq -r '.formulae[]' "${DOTFILES}"/_homebrew/*.json | xargs brew install --formula
+jq -r '.casks[]' "${DOTFILES}"/_homebrew/*.json | xargs brew install --cask

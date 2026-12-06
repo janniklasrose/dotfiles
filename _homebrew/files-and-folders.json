@@ -1,0 +1,24 @@
+{
+  "formulae": [
+    "bat",
+    "bat-extras",
+    "colordiff",
+    "dos2unix",
+    "folderify",
+    "grep",
+    "jd",
+    "jq",
+    "rename",
+    "ripgrep",
+    "rmlint",
+    "tree",
+    "unar",
+    "vim"
+  ],
+  "casks": [
+    "adobe-acrobat-reader",
+    "dupeguru",
+    "glance-chamburr",
+    "macfuse"
+  ]
+}

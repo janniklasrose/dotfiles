@@ -1,0 +1,15 @@
+{
+  "formulae": [
+    "exiftool",
+    "ffmpeg",
+    "ghostscript",
+    "imagemagick",
+    "libheif"
+  ],
+  "casks": [
+    "digikam",
+    "gimp",
+    "iina",
+    "inkscape"
+  ]
+}
